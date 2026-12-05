@@ -265,10 +265,10 @@ android {
 
         versionName = version.toString()
 
-        // G Tube is a new app starting at version 1: fixed versionCode 1.
+        // G Tube 1.1: versionCode 2 so it updates directly over 1 (code 1).
         // (Upstream Morphe derived the code from the current time; that is
-        // deliberately not used here so the first G Tube release is code 1.)
-        versionCode = 1
+        // deliberately not used here.)
+        versionCode = 2
 
         buildConfigField("String[]", "TRANSLATIONS", translationTags)
 

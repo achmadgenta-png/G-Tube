@@ -1,28 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- G Tube logo: letter G in Montserrat ExtraBold, red-orange gradient. Original artwork for G Tube. -->
+<!-- G Tube logo: original letter G in Plus Jakarta Sans ExtraBold, blue-to-teal gradient inspired by Morphe's palette. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:aapt="http://schemas.android.com/aapt"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="512"
     android:viewportHeight="512">
-    <group
-        android:scaleX="0.6"
-        android:scaleY="0.6"
-        android:translateX="102.4"
-        android:translateY="102.4">
-        <path android:pathData="M286.8 436.0Q247.1 436.0 213.4 422.5Q179.8 409.0 154.8 384.5Q129.8 360.0 116.0 327.4Q102.3 294.8 102.3 256.0Q102.3 217.2 116.0 184.6Q129.8 152.0 154.8 127.5Q179.8 103.0 213.4 89.5Q247.1 76.0 286.8 76.0Q323.1 76.0 354.9 87.2Q386.8 98.4 409.7 121.4L403.6 128.5Q379.1 105.1 349.8 95.4Q320.5 85.7 286.8 85.7Q249.6 85.7 217.8 98.7Q185.9 111.7 162.2 134.9Q138.5 158.1 125.5 188.9Q112.5 219.8 112.5 256.0Q112.5 292.2 125.5 323.1Q138.5 353.9 162.2 377.1Q185.9 400.3 217.8 413.3Q249.6 426.3 286.8 426.3Q320.5 426.3 350.3 416.1Q380.2 405.9 403.6 382.5L409.7 390.1Q386.8 413.1 354.9 424.5Q323.1 436.0 286.8 436.0ZM409.7 390.1 400.1 389.1V259.6H409.7Z">
+        <path android:pathData="M261.85,406.00Q230.64,406.00 203.72,394.69Q176.81,383.37 156.52,363.09Q136.23,342.80 124.92,315.49Q113.61,288.18 113.61,255.80Q113.61,223.43 124.53,195.92Q135.45,168.42 155.35,148.33Q175.25,128.24 201.97,117.12Q228.69,106.00 260.29,106.00Q291.89,106.00 317.05,116.53Q342.22,127.07 359.77,144.62Q377.33,162.18 384.74,183.63L331.29,209.38Q323.88,188.31 305.35,174.47Q286.82,160.62 260.29,160.62Q234.54,160.62 215.04,172.71Q195.53,184.80 184.80,206.07Q174.08,227.33 174.08,255.80Q174.08,284.28 185.39,305.74Q196.70,327.20 216.40,339.29Q236.10,351.38 261.85,351.38Q281.75,351.38 299.11,343.78Q316.47,336.17 327.20,321.73Q337.92,307.30 337.92,287.01L337.92,262.83L365.62,286.23L260.29,286.23L260.29,235.52L398.39,235.52L398.39,266.34Q398.39,301.84 386.69,328.17Q374.99,354.50 355.28,371.86Q335.58,389.22 311.20,397.61Q286.82,406.00 261.85,406.00Z">
             <aapt:attr name="android:fillColor">
                 <gradient
-                    android:endX="429"
-                    android:endY="429"
-                    android:startX="83"
-                    android:startY="83"
+                    android:startX="118"
+                    android:startY="256"
+                    android:endX="394"
+                    android:endY="256"
                     android:type="linear">
-                    <item android:color="#FF0033" android:offset="0" />
-                    <item android:color="#FF7A00" android:offset="1" />
+                    <item android:color="#1E5AA8" android:offset="0" />
+                    <item android:color="#1597B8" android:offset="0.55" />
+                    <item android:color="#00AFAE" android:offset="1" />
                 </gradient>
             </aapt:attr>
         </path>
-    </group>
 </vector>
