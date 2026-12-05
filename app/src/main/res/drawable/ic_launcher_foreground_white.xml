@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- G Tube logo: letter G in Montserrat ExtraBold. Original artwork for G Tube. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <group
+        android:scaleX="0.6"
+        android:scaleY="0.6"
+        android:translateX="102.4"
+        android:translateY="102.4">
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M286.8 436.0Q247.1 436.0 213.4 422.5Q179.8 409.0 154.8 384.5Q129.8 360.0 116.0 327.4Q102.3 294.8 102.3 256.0Q102.3 217.2 116.0 184.6Q129.8 152.0 154.8 127.5Q179.8 103.0 213.4 89.5Q247.1 76.0 286.8 76.0Q323.1 76.0 354.9 87.2Q386.8 98.4 409.7 121.4L403.6 128.5Q379.1 105.1 349.8 95.4Q320.5 85.7 286.8 85.7Q249.6 85.7 217.8 98.7Q185.9 111.7 162.2 134.9Q138.5 158.1 125.5 188.9Q112.5 219.8 112.5 256.0Q112.5 292.2 125.5 323.1Q138.5 353.9 162.2 377.1Q185.9 400.3 217.8 413.3Q249.6 426.3 286.8 426.3Q320.5 426.3 350.3 416.1Q380.2 405.9 403.6 382.5L409.7 390.1Q386.8 413.1 354.9 424.5Q323.1 436.0 286.8 436.0ZM409.7 390.1 400.1 389.1V259.6H409.7Z" />
+    </group>
+</vector>

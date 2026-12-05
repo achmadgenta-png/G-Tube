@@ -1,0 +1,6 @@
+{
+  "created_at": "2026-12-06T01:00:00",
+  "description": "## G Tube 1\n\nFirst G Tube release: Morphe Manager 2.10.2 rebranded as G Tube, with a gradient G logo, version 1, SponsorBlock off by default, and a DNS-over-HTTPS fallback for the manager's own connections.",
+  "download_url": "https://github.com/achmadgenta-png/G-Tube/releases/download/v1/G-Tube-1.apk",
+  "version": "1"
+}

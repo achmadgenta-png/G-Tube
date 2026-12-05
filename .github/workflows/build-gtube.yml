@@ -1,0 +1,102 @@
+name: Build G Tube APK
+
+# G Tube v1: builds the rebranded Morphe Manager (app name "G Tube",
+# versionName 1, versionCode 1) and creates a GitHub Release with the APK.
+# Signing uses a fixed G Tube keystore whose base64 is in the
+# KEYSTORE_B64 secret (passwords in KEYSTORE_PASSWORD /
+# KEYSTORE_ENTRY_ALIAS / KEYSTORE_ENTRY_PASSWORD). Keep that keystore:
+# losing it means every user must uninstall before updating.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Restore release keystore
+        run: |
+          echo "${{ secrets.KEYSTORE_B64 }}" | base64 -d > app/keystore.jks
+          ls -la app/keystore.jks
+
+      - name: Set up JDKs
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: |
+            17
+            25
+            21
+
+      - name: Cache Gradle
+        uses: burrunan/gradle-cache-action@v3
+
+      - name: Build release APK
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEYSTORE_ENTRY_ALIAS: ${{ secrets.KEYSTORE_ENTRY_ALIAS }}
+          KEYSTORE_ENTRY_PASSWORD: ${{ secrets.KEYSTORE_ENTRY_PASSWORD }}
+          _JAVA_OPTIONS: "-Djava.awt.headless=true"
+        run: |
+          chmod +x ./gradlew
+          ./gradlew :app:assembleRelease --stacktrace
+
+      - name: Prepare release files
+        run: |
+          APK=$(find app/build/outputs/apk/release -name '*-release.apk' | head -1)
+          echo "Built APK: $APK"
+          ls -lh "$APK"
+          cp "$APK" G-Tube-1.apk
+          ls -lh G-Tube-1.apk
+          cd app/src/main/assets && zip -qr ../../../gtube-icon.zip gtube-icon && cd ../../..
+          ls -lh gtube-icon.zip
+
+      - name: Create GitHub Release v1
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1
+          name: G Tube 1
+          draft: false
+          prerelease: false
+          files: |
+            G-Tube-1.apk
+            gtube-icon.zip
+          body: |
+            # G Tube 1
+
+            G Tube is Morphe Manager rebranded: a patcher for YouTube, YouTube Music and Reddit — no ads, background play, SponsorBlock, Return YouTube Dislike. Version 1, first release.
+
+            | | |
+            | --- | --- |
+            | Version | 1 |
+            | File | `G-Tube-1.apk` |
+            | Package | `app.gtube.manager` |
+            | Android minimum | 8.0 (API 26) |
+
+            ## What's new in 1
+
+            - App name and logo: **G Tube** — gradient G (Montserrat ExtraBold, red to orange).
+            - Patched YouTube defaults to the name **G Tube** and the gradient G icon, no manual setting needed.
+            - **SponsorBlock is off by default** — under ad-blocking Private DNS its API often fails and spams "SponsorBlock is temporarily not available". Turn it on in Expert mode if you want it.
+            - **DNS-over-HTTPS fallback** for G Tube's own connections (patch downloads, update checks): system DNS first, then Cloudflare, then Google, when the system resolver fails.
+            - **Private DNS help** in the app: Settings > About > Help > Private DNS.
+            - MicroG stays a separate app — G Tube guides you to install it for Google login.
+
+            ## How to install
+
+            1. Download `G-Tube-1.apk` below and install it.
+            2. Open G Tube, pick YouTube, and follow the on-screen steps to download the original YouTube APK (latest supported version) and patch it.
+            3. Install MicroG-RE when prompted, log in with your Google account in MicroG, and your watch history will be saved like normal YouTube.
+
+            ## Notes
+
+            - Patch sources still come from Morphe (morphe-patches); G Tube is only the manager app, rebranded.
+            - If videos load slowly on Private DNS, see Settings > About > Help > Private DNS in the app.
