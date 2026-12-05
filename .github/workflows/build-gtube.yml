@@ -56,7 +56,7 @@ jobs:
           ls -lh "$APK"
           cp "$APK" G-Tube-1.apk
           ls -lh G-Tube-1.apk
-          cd app/src/main/assets && zip -qr ../../../gtube-icon.zip gtube-icon && cd ../../..
+          (cd app/src/main/assets && zip -qr "$GITHUB_WORKSPACE/gtube-icon.zip" gtube-icon)
           ls -lh gtube-icon.zip
 
       - name: Create GitHub Release v1
