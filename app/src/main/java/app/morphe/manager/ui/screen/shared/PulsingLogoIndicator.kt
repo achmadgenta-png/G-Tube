@@ -32,7 +32,7 @@ import kotlin.time.Duration.Companion.milliseconds
 private val APPEAR_DELAY = 300.milliseconds
 
 /**
- * Branded loading animation that pulses the Morphe logo icon.
+ * Branded loading animation that pulses the G Tube logo icon.
  * Use instead of [androidx.compose.material3.CircularProgressIndicator] for in-app loading states.
  *
  * @param delayed Holds the logo back briefly, so a load that finishes at once never flashes it

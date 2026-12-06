@@ -24,7 +24,7 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import app.morphe.manager.ui.screen.shared.Defaults
 import app.morphe.manager.ui.screen.shared.shapedIndication
-import app.morphe.manager.ui.theme.MorpheBrandBlue
+import app.morphe.manager.ui.theme.GtubeBrandPurple
 import com.composables.icons.materialsymbols.MaterialSymbols
 import com.composables.icons.materialsymbols.rounded.*
 import kotlinx.coroutines.delay
@@ -204,7 +204,7 @@ private fun PairsCard(state: PairsGameState, index: Int, size: Dp) {
 }
 
 private val PairsBg           = Color(0xFF161B2B)
-private val PairsCardBack     = MorpheBrandBlue
+private val PairsCardBack     = GtubeBrandPurple
 private val PairsCardFace     = Color(0xFF262C40)
 private val PairsStrikeLeft   = Color(0xFF5CE8E7)
 private val PairsStrikeSpent  = Color(0xFF3A4055)

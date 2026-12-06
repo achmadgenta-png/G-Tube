@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- G Tube wordmark letter: G in Fraunces Black, aurora gradient, sharing its viewport with ic_gtube_wordmark_text. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="347dp"
+    android:height="106dp"
+    android:viewportWidth="347"
+    android:viewportHeight="106">
+    <path android:pathData="M74.47 87.6Q74.47 89.46 73.67 90.31Q72.88 91.16 71.2 91.16Q69.96 91.16 68.17 90.3Q66.37 89.43 64.4 88.3Q62.43 87.17 60.59 86.3Q58.76 85.44 57.41 85.44Q56.49 85.44 55.06 86.29Q53.63 87.14 51.61 88.26Q49.6 89.38 46.92 90.23Q44.23 91.08 40.75 91.08Q32.94 91.08 26.63 88.45Q20.31 85.81 15.79 80.89Q11.26 75.96 8.85 69.08Q6.43 62.19 6.43 53.69Q6.43 44.91 9.22 37.53Q12.02 30.14 17.15 24.71Q22.28 19.29 29.3 16.3Q36.32 13.32 44.77 13.32Q49.2 13.32 52.09 14.22Q54.98 15.13 56.76 16.05Q58.54 16.97 59.62 16.97Q60.97 16.97 62.6 16.05Q64.24 15.13 65.86 14.22Q67.48 13.32 68.75 13.32Q69.64 13.32 70.14 14Q70.64 14.67 71.09 16.67L75.39 38.67Q75.74 39.97 75.2 40.86Q74.66 41.75 73.5 42.08Q72.26 42.37 71.26 41.93Q70.26 41.48 69.56 40.08Q66.07 32.06 62.32 27.44Q58.57 22.82 54.71 20.87Q50.84 18.91 46.98 18.91Q41.77 18.91 38.03 22.47Q34.29 26.04 32.3 33.04Q30.3 40.05 30.3 50.45Q30.3 60.81 32.78 68.13Q35.27 75.45 39.23 79.32Q43.2 83.2 47.63 83.2Q48.95 83.2 50.02 82.74Q51.09 82.28 51.84 81.47Q52.6 80.66 53 79.56Q53.41 78.47 53.41 77.2V61.68Q53.41 60.54 52.78 60Q52.14 59.46 50.87 59.09L48.01 58.41Q46.82 57.9 46.12 57.25Q45.42 56.6 45.42 55.47Q45.42 54.23 46.2 53.48Q46.98 52.74 48.63 52.74H76.74Q78.41 52.74 79.18 53.5Q79.95 54.25 79.95 55.47Q79.95 56.49 79.44 57.14Q78.92 57.79 77.9 58.28L76.47 58.79Q75.6 59.17 75.04 59.79Q74.47 60.41 74.47 61.68Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="4"
+                android:startY="53"
+                android:endX="81"
+                android:endY="53">
+                <item android:offset="0" android:color="#FF5E8A" />
+                <item android:offset="0.5" android:color="#7C5CFF" />
+                <item android:offset="1" android:color="#38BDF8" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

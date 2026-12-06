@@ -1400,6 +1400,7 @@ Rincian: %2$s"</string>
     <string name="credits_prior_development">Pengembangan sebelumnya</string>
     <!-- Names which part of G Tube the About dialog is about, under the name "G Tube". The patched apps say "Patches" in the same place -->
     <string name="about_component">Manajer</string>
+    <string name="about_attribution">Berdasarkan G Tube Manager; patch oleh G Tube</string>
     <string name="about_update_available">Tersedia pembaruan: %s</string>
     <string name="about_up_to_date">Terbaru</string>
     <string name="about_links">Tautan resmi</string>

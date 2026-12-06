@@ -24,8 +24,8 @@ import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.unit.dp
 import androidx.core.graphics.createBitmap
-import app.morphe.manager.ui.theme.MorpheBrandBlue
-import app.morphe.manager.ui.theme.MorpheBrandTeal
+import app.morphe.manager.ui.theme.GtubeBrandPurple
+import app.morphe.manager.ui.theme.GtubeBrandSky
 import app.morphe.manager.ui.theme.isDarkTheme
 import kotlin.math.ceil
 import kotlin.math.roundToInt
@@ -364,7 +364,7 @@ private class ColumnTints(columnCount: Int, isDarkTheme: Boolean) {
         for (index in 0 until columnCount) {
             val position = if (columnCount == 1) 0f else index.toFloat() / (columnCount - 1)
             // The brand gradient, read left to right across the screen the way the wordmark reads
-            val brand = lerp(MorpheBrandBlue, MorpheBrandTeal, position)
+            val brand = lerp(GtubeBrandPurple, GtubeBrandSky, position)
             // The brand blue is too light to read as code on a light background
             val trailColor = if (isDarkTheme) brand else lerp(brand, Color.Black, 0.3f)
 

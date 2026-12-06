@@ -74,7 +74,7 @@ import app.morphe.manager.ui.model.PatchProgressSource
 import app.morphe.manager.ui.model.State
 import app.morphe.manager.ui.screen.shared.*
 import app.morphe.manager.ui.screen.shared.Animations
-import app.morphe.manager.ui.theme.MorpheBrandTeal
+import app.morphe.manager.ui.theme.GtubeBrandSky
 import app.morphe.manager.util.formatBytesForReport
 import app.morphe.manager.util.formatCount
 import app.morphe.manager.util.formatKibibytesPerSecond
@@ -710,7 +710,7 @@ private fun ExpertLogPanel(
     val logItems = patchProgress.logItems
     // Decoration only: the log's own colors keep telling warnings and errors apart
     val appAccent = LocalAccent.current
-    val dotColor = appAccent ?: MorpheBrandTeal
+    val dotColor = appAccent ?: GtubeBrandSky
 
     Surface(
         modifier = modifier,

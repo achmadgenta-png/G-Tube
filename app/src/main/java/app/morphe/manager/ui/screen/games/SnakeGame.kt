@@ -27,8 +27,8 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import app.morphe.manager.R
 import app.morphe.manager.ui.screen.shared.Defaults
-import app.morphe.manager.ui.theme.MorpheBrandBlue
-import app.morphe.manager.ui.theme.MorpheBrandTeal
+import app.morphe.manager.ui.theme.GtubeBrandPurple
+import app.morphe.manager.ui.theme.GtubeBrandSky
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.isActive
 import kotlin.math.abs
@@ -179,6 +179,6 @@ private fun SnakeCanvas(state: SnakeGameState, modifier: Modifier) {
 
 private val SnakeBg   = Color(0xFF0B1A2E)
 private val SnakeGrid = Color(0x0EFFFFFF)
-private val SnakeHead = MorpheBrandTeal
-private val SnakeBody = MorpheBrandBlue
+private val SnakeHead = GtubeBrandSky
+private val SnakeBody = GtubeBrandPurple
 private val SnakeFood = Color(0xFF5CE8E7)

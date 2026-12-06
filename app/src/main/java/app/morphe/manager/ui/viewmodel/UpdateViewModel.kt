@@ -128,7 +128,7 @@ class UpdateViewModel(
     private fun resolveUpdate() = viewModelScope.launch {
         isCheckingForUpdate = true
         try {
-            messages.reportingFailure(R.string.failed_to_download_update, "Failed to download Morphe Manager") {
+            messages.reportingFailure(R.string.failed_to_download_update, "Failed to download G Tube Manager") {
                 releaseInfo = managerUpdateRepository.getOrRefresh()
             }
         } finally {

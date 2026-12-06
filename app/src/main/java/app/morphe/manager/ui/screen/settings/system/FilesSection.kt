@@ -104,7 +104,7 @@ fun FilesSection(
                 importExportViewModel = importExportViewModel,
                 tour = tour,
                 onImport = { importKeystoreLauncher() },
-                onExport = { exportKeystore("Morphe.p12") }
+                onExport = { exportKeystore("G-Tube.p12") }
             )
             SubpageItem(
                 subpage = SettingsSubpage.SETTINGS_BACKUP,

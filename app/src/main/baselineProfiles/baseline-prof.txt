@@ -9949,9 +9949,9 @@ HSPLapp/morphe/manager/ui/screen/shared/ModalLayerState;->getModals()Landroidx/c
 HSPLapp/morphe/manager/ui/screen/shared/ModalLayerState;->getOpaqueModals()I
 HSPLapp/morphe/manager/ui/screen/shared/ModalLayerState;->getRoot()Lapp/morphe/manager/ui/screen/shared/ModalLayerState;
 HSPLapp/morphe/manager/ui/screen/shared/ModalLayerState;->setComposingIn(Z)V
-Lapp/morphe/manager/ui/screen/shared/MorpheLogoKt;
-HSPLapp/morphe/manager/ui/screen/shared/MorpheLogoKt;->MorpheWordmark-iJQMabo(Landroidx/compose/ui/Modifier;JLandroidx/compose/runtime/Composer;II)V
-HSPLapp/morphe/manager/ui/screen/shared/MorpheLogoKt;->rememberPlatformPainter(ILandroidx/compose/runtime/Composer;I)Landroidx/compose/ui/graphics/painter/Painter;
+Lapp/morphe/manager/ui/screen/shared/GtubeLogoKt;
+HSPLapp/morphe/manager/ui/screen/shared/GtubeLogoKt;->GtubeWordmark-iJQMabo(Landroidx/compose/ui/Modifier;JLandroidx/compose/runtime/Composer;II)V
+HSPLapp/morphe/manager/ui/screen/shared/GtubeLogoKt;->rememberPlatformPainter(ILandroidx/compose/runtime/Composer;I)Landroidx/compose/ui/graphics/painter/Painter;
 Lapp/morphe/manager/ui/screen/shared/MultiSelectBarKt;
 HSPLapp/morphe/manager/ui/screen/shared/MultiSelectBarKt;->MultiSelectBar(IIZLkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Ljava/util/List;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;II)V
 Lapp/morphe/manager/ui/screen/shared/MultiSelectDisplay;

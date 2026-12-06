@@ -240,7 +240,7 @@ fun DialogHostScope.FilePicker(
     val context = LocalContext.current
     val coroutineScope = rememberCoroutineScope()
     val allowedExtensions = remember(mimeTypes) { resolveAllowedExtensions(mimeTypes) }
-    val mppIcon = rememberMorpheLogoBitmap()
+    val mppIcon = rememberGtubeLogoBitmap()
     val modDateFormat = remember { modDateFormat(context) }
     val hasRoot = remember { Shell.isAppGrantedRoot() == true }
     val roots = remember(hasRoot) { storageRoots(context, hasRoot) }

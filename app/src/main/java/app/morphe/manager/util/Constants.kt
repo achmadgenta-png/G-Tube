@@ -41,7 +41,11 @@ const val GTUBE_GITHUB_URL = "https://github.com/achmadgenta-png/G-Tube"
 const val MANAGER_REPO_URL = GTUBE_GITHUB_URL
 const val SOURCE_REPO_URL = "$MORPHE_GITHUB_URL/morphe-patches"
 
-const val SOURCE_NAME = "Morphe Patches"
+/** Display name of the default patch source in G Tube's UI. The patches themselves still come from Morphe. */
+const val SOURCE_NAME = "G Tube Patches"
+
+/** Default source display name before G Tube 1.3, migrated to [SOURCE_NAME] on load. */
+const val LEGACY_SOURCE_NAME = "Morphe Patches"
 
 /** Key the releases of [SOURCE_REPO_URL] are signed with, see PatchBundleSignature. */
 const val SOURCE_SIGNING_KEY = "g8Ys9leTu2yeixojeR35HrNkK6eOSLpA6nNIizRutqI="

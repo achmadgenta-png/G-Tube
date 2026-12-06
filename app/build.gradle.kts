@@ -265,10 +265,10 @@ android {
 
         versionName = version.toString()
 
-        // G Tube 1.2: versionCode 3 so it updates directly over 1.1 (code 2).
+        // G Tube 1.3: versionCode 4 so it updates directly over 1.2 (code 3).
         // (Upstream Morphe derived the code from the current time; that is
         // deliberately not used here.)
-        versionCode = 3
+        versionCode = 4
 
         buildConfigField("String[]", "TRANSLATIONS", translationTags)
 

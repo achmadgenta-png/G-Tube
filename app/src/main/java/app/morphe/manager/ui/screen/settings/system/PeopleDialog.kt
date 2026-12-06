@@ -108,8 +108,8 @@ private data class Project(
 }
 
 private val currentProject = Project(
-    name = "Morphe",
-    organization = MORPHE_GITHUB_ORG,
+    name = "G Tube",
+    organization = "achmadgenta-png",
     url = "$MANAGER_REPO_URL/graphs/contributors",
     ownPicture = true
 )

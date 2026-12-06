@@ -89,7 +89,7 @@ fun BundleIcon(
     // Kept apart from the card under it, which a source's problem fills with the same container
     val animatedColor by animateColorAsState(
         targetValue = when {
-            isMorpheSource -> Color.White
+            isMorpheSource -> Color(0xFF111111)
             hasBundleError -> MaterialTheme.colorScheme.errorContainer.distinctFromCard()
             // Matches the icon below, which a missing source wears as well
             hasMetadataError || isMissing -> SemanticTone.Warning.container.distinctFromCard()
@@ -117,7 +117,7 @@ fun BundleIcon(
         color = animatedColor
     ) {
         when {
-            isMorpheSource -> MorpheLauncherLogo(modifier = Modifier.fillMaxSize())
+            isMorpheSource -> GtubeLauncherLogo(modifier = Modifier.fillMaxSize())
 
             hasBundleError -> {
                 Icon(

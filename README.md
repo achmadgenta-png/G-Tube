@@ -6,7 +6,7 @@
 
 # G Tube
 
-> G Tube is Morphe Manager, rebranded for personal use: same patcher for YouTube, YouTube Music and Reddit, with an aurora gradient G logo (Fraunces Black, pink to purple to sky blue on black), version 1.2, SponsorBlock off by default, and a DNS-over-HTTPS fallback for the manager’s own connections. Patch sources still come from Morphe (morphe-patches). MicroG stays a separate app — G Tube only guides you to install it.
+> G Tube is Morphe Manager, rebranded for personal use: same patcher for YouTube, YouTube Music and Reddit, with an aurora gradient G logo (Fraunces Black, pink to purple to sky blue on black), version 1.3, SponsorBlock off by default, and a DNS-over-HTTPS fallback for the manager’s own connections. Patch sources still come from Morphe (morphe-patches). MicroG stays a separate app — G Tube only guides you to install it.
 >
 > Private DNS note: if you use an ad-blocking Private DNS and videos load slowly, see Settings > About > Help > Private DNS in the app. Known case: ControlD Free p2 (p2.freedns.controld.com, Ads and Tracking filter) blocks sponsor.ajay.app / sb.ltn.fi and returnyoutubedislikeapi.com — G Tube's DoH fallback only covers its own connections, not DNS inside the patched YouTube app or MicroG, so for SponsorBlock / dislikes switch to ControlD p0/p1 or dns.google, or whitelist those domains.
 

@@ -29,7 +29,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import app.morphe.manager.R
 import app.morphe.manager.ui.screen.shared.Defaults
-import app.morphe.manager.ui.theme.MorpheBrandTeal
+import app.morphe.manager.ui.theme.GtubeBrandSky
 import kotlinx.coroutines.isActive
 import kotlin.math.abs
 import kotlin.math.cos
@@ -291,7 +291,7 @@ private fun BricksCanvas(state: BricksGameState, modifier: Modifier) {
 }
 
 private val BricksBg     = Color(0xFF101828)
-private val BricksPaddle = MorpheBrandTeal
+private val BricksPaddle = GtubeBrandSky
 private val BricksBall   = Color(0xFFF5F7FA)
 
 // Warm at the top, cool at the bottom, so the rows still read apart in monochrome

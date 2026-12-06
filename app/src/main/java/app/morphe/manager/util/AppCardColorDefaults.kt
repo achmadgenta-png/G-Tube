@@ -7,8 +7,8 @@ package app.morphe.manager.util
 
 import androidx.compose.ui.graphics.Color
 import app.morphe.manager.R
-import app.morphe.manager.ui.theme.MorpheBrandBlue
-import app.morphe.manager.ui.theme.MorpheBrandTeal
+import app.morphe.manager.ui.theme.GtubeBrandPurple
+import app.morphe.manager.ui.theme.GtubeBrandSky
 import kotlinx.serialization.Serializable
 
 @Serializable
@@ -92,10 +92,10 @@ object AppCardColorDefaults {
     /** Card gradient of an app whose bundle declares no color. */
     val defaultGradientColors: List<Color> = brandGradient(defaultDownloadColor)
 
-    val defaultSolidColor: Color = MorpheBrandBlue
+    val defaultSolidColor: Color = GtubeBrandPurple
 
-    /** Card gradient that starts from an app's own [color] and ends in the Morphe brand colors. */
-    fun brandGradient(color: Color): List<Color> = listOf(color, MorpheBrandBlue, MorpheBrandTeal)
+    /** Card gradient that starts from an app's own [color] and ends in the G Tube aurora colors. */
+    fun brandGradient(color: Color): List<Color> = listOf(color, GtubeBrandPurple, GtubeBrandSky)
 
     fun isBundleColor(hex: String): Boolean =
         hex.trim().equals(BUNDLE_COLOR_TOKEN, ignoreCase = true)

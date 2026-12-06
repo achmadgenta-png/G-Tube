@@ -143,12 +143,12 @@ fun DialogHostScope.ManagerChangelogDialog(
         // The timeline gives up its leading edge to the rail, so the list takes the wider layout.
         // The header holds the top, and progress and results sit centered in the room below it
         header = {
-            // Headed by Morphe itself, as a source's changelog is by the source. The version is the
+            // Headed by G Tube itself, as a source's changelog is by the source. The version is the
             // one on its way where there is one, so a download names what it fetches
             ListDialogHeader(
                 icon = { modifier ->
-                    Surface(modifier = modifier, shape = CircleShape, color = Color.White) {
-                        MorpheLauncherLogo(modifier = Modifier.fillMaxSize())
+                    Surface(modifier = modifier, shape = CircleShape, color = Color(0xFF111111)) {
+                        GtubeLauncherLogo(modifier = Modifier.fillMaxSize())
                     }
                 },
                 // With no update on the way, this is just the changelog

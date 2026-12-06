@@ -13,8 +13,8 @@ import app.morphe.manager.R
 import app.morphe.manager.domain.manager.PreferencesManager
 import app.morphe.manager.domain.manager.base.IntPreference
 import app.morphe.manager.ui.screen.shared.autoMirrored
-import app.morphe.manager.ui.theme.MorpheBrandBlue
-import app.morphe.manager.ui.theme.MorpheBrandTeal
+import app.morphe.manager.ui.theme.GtubeBrandPurple
+import app.morphe.manager.ui.theme.GtubeBrandSky
 import app.morphe.manager.util.AppCoroutineScope
 import com.composables.icons.materialsymbols.MaterialSymbols
 import com.composables.icons.materialsymbols.rounded.*
@@ -61,7 +61,7 @@ enum class MiniGame(
         R.string.mini_game_snake,
         R.string.mini_game_snake_picker_subtitle,
         MaterialSymbols.Rounded.Gesture,
-        MorpheBrandTeal
+        GtubeBrandSky
     ),
     DINO(
         R.string.mini_game_dino,
@@ -93,7 +93,7 @@ enum class MiniGame(
         R.string.mini_game_pairs,
         R.string.mini_game_pairs_picker_subtitle,
         MaterialSymbols.Rounded.Style,
-        MorpheBrandBlue,
+        GtubeBrandPurple,
         realTime = false
     )
 }

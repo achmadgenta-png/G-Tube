@@ -12,11 +12,11 @@ package app.morphe.manager.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-/** Morphe's brand blue, where its gradient starts. */
-val MorpheBrandBlue = Color(0xFF1E5AA8)
+/** G Tube's aurora purple, the middle of its logo gradient. */
+val GtubeBrandPurple = Color(0xFF7C5CFF)
 
-/** Morphe's brand teal, where its gradient ends. */
-val MorpheBrandTeal = Color(0xFF00AFAE)
+/** G Tube's aurora sky blue, where its logo gradient ends. */
+val GtubeBrandSky = Color(0xFF38BDF8)
 
 val theme_light_primary = Color(0xFF005FAC)
 val theme_light_onPrimary = Color(0xFFFFFFFF)

@@ -330,7 +330,7 @@ internal fun HomeCategoryHeader(
 }
 
 /**
- * Circular avatar for a source-group header. The default (Morphe) source gets the app
+ * Circular avatar for a source-group header. The default (G Tube) source gets the app
  * launcher icon; other sources use the remote avatar from the bundle metadata, with a
  * neutral placeholder when no URL is available.
  */
@@ -343,12 +343,12 @@ private fun SourceCategoryIcon(
         modifier = modifier,
         shape = CircleShape,
         color = if (group.sourceIsDefault)
-            Color.White
+            Color(0xFF111111)
         else
             MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.55f)
     ) {
         when {
-            group.sourceIsDefault -> MorpheLauncherLogo(modifier = Modifier.fillMaxSize())
+            group.sourceIsDefault -> GtubeLauncherLogo(modifier = Modifier.fillMaxSize())
 
             group.sourceAvatarUrl != null -> {
                 RemoteAvatar(

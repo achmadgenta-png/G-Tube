@@ -38,6 +38,7 @@ import app.morphe.manager.patcher.patch.splitsBuildsOf
 import app.morphe.manager.ui.screen.shared.UserMessages
 import app.morphe.manager.ui.viewmodel.BundleSnapshot
 import app.morphe.manager.util.*
+import app.morphe.manager.util.LEGACY_SOURCE_NAME
 import app.morphe.patcher.currentPatcherVersion
 import app.morphe.patcher.patch.FormFactor
 import io.ktor.client.plugins.ResponseException
@@ -561,9 +562,12 @@ class PatchBundleRepository(
             ready.copy(info = ready.info.puttingAll(loadMetadata(unread)))
         }
 
-        // Ensure official bundle has default display name if none is set
+        // Ensure official bundle has the G Tube display name: set it if none is set, and
+        // migrate installs that still carry the pre-1.3 default ("Morphe Patches")
         val officialSource = sources[0]
-        if (officialSource != null && officialSource.displayName.isNullOrBlank()) {
+        if (officialSource != null &&
+            (officialSource.displayName.isNullOrBlank() || officialSource.displayName == LEGACY_SOURCE_NAME)
+        ) {
             updateDb(officialSource.uid) { it.copy(displayName = SOURCE_NAME) }
             sources[officialSource.uid] = officialSource.copy(displayName = SOURCE_NAME)
         }

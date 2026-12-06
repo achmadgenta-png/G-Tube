@@ -27,11 +27,11 @@ import androidx.core.graphics.createBitmap
 import app.morphe.manager.R
 
 /**
- * The Morphe launcher logo in its own colors, for the white circle Morphe itself is shown in: the
+ * The G Tube launcher logo in its own colors, for the black circle G Tube itself is shown in: the
  * source it ships with, and its own update. Scaled up past the foreground's safe zone to fill it.
  */
 @Composable
-fun MorpheLauncherLogo(modifier: Modifier = Modifier) {
+fun GtubeLauncherLogo(modifier: Modifier = Modifier) {
     Image(
         painter = rememberPlatformPainter(R.drawable.ic_launcher_foreground),
         contentDescription = null,
@@ -44,23 +44,23 @@ fun MorpheLauncherLogo(modifier: Modifier = Modifier) {
 }
 
 /**
- * The Morphe wordmark: the logo's M in its own colors, then the rest of the name in [textColor],
+ * The G Tube wordmark: the Fraunces G in its aurora gradient, then " Tube" in [textColor],
  * so it reads on whatever the theme lays under it.
  */
 @Composable
-fun MorpheWordmark(
+fun GtubeWordmark(
     modifier: Modifier = Modifier,
     textColor: Color = MaterialTheme.colorScheme.onSurface
 ) {
     // Both halves share one viewport, so laid over each other they line up as the one mark
     Box(modifier = modifier.aspectRatio(WORDMARK_ASPECT_RATIO)) {
         Image(
-            painter = rememberPlatformPainter(R.drawable.ic_morphe_wordmark_letter),
+            painter = rememberPlatformPainter(R.drawable.ic_gtube_wordmark_letter),
             contentDescription = null,
             modifier = Modifier.matchParentSize()
         )
         Image(
-            painter = rememberPlatformPainter(R.drawable.ic_morphe_wordmark_text),
+            painter = rememberPlatformPainter(R.drawable.ic_gtube_wordmark_text),
             contentDescription = null,
             colorFilter = ColorFilter.tint(textColor),
             modifier = Modifier.matchParentSize()
@@ -69,11 +69,11 @@ fun MorpheWordmark(
 }
 
 /** Width over height of the wordmark's viewport, cut to the edges of the letters. */
-private const val WORDMARK_ASPECT_RATIO = 428f / 106f
+private const val WORDMARK_ASPECT_RATIO = 347f / 106f
 
 /**
- * Painter for a vector of the Morphe branding, loaded as a platform drawable since `painterResource` cannot
- * be trusted with them in release builds, see [rememberMorpheLogoBitmap].
+ * Painter for a vector of the G Tube branding, loaded as a platform drawable since `painterResource` cannot
+ * be trusted with them in release builds, see [rememberGtubeLogoBitmap].
  */
 @Composable
 private fun rememberPlatformPainter(@DrawableRes id: Int): Painter {
@@ -82,15 +82,15 @@ private fun rememberPlatformPainter(@DrawableRes id: Int): Painter {
 }
 
 /**
- * Monochrome Morphe logo rasterized for use with a tinted [androidx.compose.material3.Icon].
+ * Monochrome G Tube logo rasterized for use with a tinted [androidx.compose.material3.Icon].
  * Loaded as a platform drawable and drawn to a bitmap because `painterResource` crashes on this vector in release builds.
  */
 @Composable
-fun rememberMorpheLogoBitmap(): ImageBitmap? {
+fun rememberGtubeLogoBitmap(): ImageBitmap? {
     val context = LocalContext.current
     return remember(context) {
         runCatching {
-            val drawable = ContextCompat.getDrawable(context, R.drawable.ic_mpp) ?: return@runCatching null
+            val drawable = ContextCompat.getDrawable(context, R.drawable.ic_gtube_g) ?: return@runCatching null
             val size = 96
             // The path spans nearly the full viewport, so inset it to Material's 20dp live area
             val inset = size / 24

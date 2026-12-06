@@ -32,7 +32,7 @@ import org.koin.androidx.compose.koinViewModel
  */
 @Composable
 fun AboutGroup(onOpenSubpage: (SettingsSubpage) -> Unit) {
-    val logo = rememberMorpheLogoBitmap()
+    val logo = rememberGtubeLogoBitmap()
     var showAboutDialog by rememberSaveable { mutableStateOf(false) }
 
     DialogHost(visible = showAboutDialog) {

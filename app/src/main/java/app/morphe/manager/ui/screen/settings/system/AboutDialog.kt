@@ -175,12 +175,12 @@ private fun AboutHeader() {
         Box(
             modifier = Modifier
                 .size(LogoTileSize)
-                // The logo is drawn past its bounds to fill them, see MorpheLauncherLogo
+                // The logo is drawn past its bounds to fill them, see GtubeLauncherLogo
                 .clip(RoundedCornerShape(Defaults.CornerLargeIncreased))
-                .background(neutralVeil(textColor)),
+                .background(Color(0xFF111111)),
             contentAlignment = Alignment.Center
         ) {
-            MorpheLauncherLogo(modifier = Modifier.fillMaxSize())
+            GtubeLauncherLogo(modifier = Modifier.fillMaxSize())
         }
 
         Column {
@@ -190,10 +190,15 @@ private fun AboutHeader() {
                 fontWeight = FontWeight.Bold,
                 color = textColor
             )
-            // Names which part of Morphe this is, as the patched apps name the patches
             Text(
                 text = stringResource(R.string.about_component),
                 style = MaterialTheme.typography.bodyMedium,
+                color = dialogSecondaryTextColor()
+            )
+            // Honest upstream credit, kept small under the G Tube name
+            Text(
+                text = stringResource(R.string.about_attribution),
+                style = MaterialTheme.typography.bodySmall,
                 color = dialogSecondaryTextColor()
             )
         }

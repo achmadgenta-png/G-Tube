@@ -215,7 +215,7 @@ fun DialogHostScope.AdaptiveIconCreatorDialog(
 
     // The patch keeps its Morphe logo for the icons a picture without transparency cannot be cut into
     val morpheLogo = rememberDrawablePainter(
-        drawable = remember(context) { ContextCompat.getDrawable(context, R.drawable.ic_mpp) }
+        drawable = remember(context) { ContextCompat.getDrawable(context, R.drawable.ic_gtube_g) }
     )
     val logoFallback = morpheLogo.takeIf { foreground.value?.isOpaque == true }
 
