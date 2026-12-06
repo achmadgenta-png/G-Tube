@@ -1,6 +1,6 @@
 {
-  "created_at": "2026-12-06T06:28:00",
-  "description": "## G Tube 1.1\n\nNew G Tube logo: letter G in Plus Jakarta Sans ExtraBold with a Morphe-like blue-to-teal gradient (#1E5AA8 to #00AFAE). SponsorBlock off by default, and a DNS-over-HTTPS fallback for the manager's own connections.",
-  "download_url": "https://github.com/achmadgenta-png/G-Tube/releases/download/v1.1/G-Tube-1.1.apk",
-  "version": "1.1"
+  "created_at": "2026-12-06T07:05:00",
+  "description": "## G Tube 1.2\n\nNew G Tube logo chosen by the user: letter G in Fraunces Black with an aurora gradient (#FF5E8A to #7C5CFF to #38BDF8) on a black background. SponsorBlock off by default, and a DNS-over-HTTPS fallback for the manager's own connections.",
+  "download_url": "https://github.com/achmadgenta-png/G-Tube/releases/download/v1.2/G-Tube-1.2.apk",
+  "version": "1.2"
 }

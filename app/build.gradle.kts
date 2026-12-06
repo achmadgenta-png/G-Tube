@@ -265,10 +265,10 @@ android {
 
         versionName = version.toString()
 
-        // G Tube 1.1: versionCode 2 so it updates directly over 1 (code 1).
+        // G Tube 1.2: versionCode 3 so it updates directly over 1.1 (code 2).
         // (Upstream Morphe derived the code from the current time; that is
         // deliberately not used here.)
-        versionCode = 2
+        versionCode = 3
 
         buildConfigField("String[]", "TRANSLATIONS", translationTags)
 
@@ -498,7 +498,7 @@ val launcherIconMarks = linkedMapOf(
 val launcherIconBackgrounds = listOf(
     // id to (base mark, other marks that read on it). A mark reads when it keeps a contrast of
     // about 2.5:1 against the background, the brand mark about 2:1 at its weaker end
-    "default" to ("color" to listOf("black")),
+    "default" to ("color" to listOf("white")),
     "light_2" to ("color" to listOf("black")),
     "light_3" to ("color" to listOf("black")),
     "light_4" to ("color" to listOf("black")),
